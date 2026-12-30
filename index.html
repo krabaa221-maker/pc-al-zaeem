@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090d18" />
+  <meta name="description" content="بي سي الزعيم - متجر الكمبيوتر والقيمنق وتجميعات PC وملحقات الألعاب." />
+  <title>بي سي الزعيم | عالم الكمبيوتر والقيمنق</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="announcement">
+    <span class="announcement-dot"></span>
+    <span>أهلاً بك في بي سي الزعيم — جهّز سيت أبك على كيفك</span>
+    <span class="announcement-side">الأسعار المعروضة تجريبية وقابلة للتعديل</span>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-main">
+      <a class="brand" href="#home" aria-label="بي سي الزعيم - الرئيسية">
+        <span class="brand-mark"><span>ZA</span><i></i></span>
+        <span class="brand-copy"><strong>بي سي <b>الزعيم</b></strong><small>PC AL ZAEEM</small></span>
+      </a>
+
+      <form class="search-wrap" id="searchForm" role="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+        <input id="searchInput" type="search" placeholder="ابحث عن قطعة، شاشة، سماعة..." autocomplete="off" aria-label="ابحث في المنتجات" />
+        <button type="submit">بحث</button>
+      </form>
+
+      <div class="header-actions">
+        <a class="support-link" href="#contact">
+          <span class="action-icon"><svg viewBox="0 0 24 24"><path d="M4 13v-2a8 8 0 0 1 16 0v2"></path><path d="M4 13h3v6H6a2 2 0 0 1-2-2zM20 13h-3v6h1a2 2 0 0 0 2-2z"></path></svg></span>
+          <span><small>تحتاج مساعدة؟</small><b>تواصل معنا</b></span>
+        </a>
+        <button class="cart-button" id="openCart" aria-label="فتح سلة المشتريات">
+          <span class="action-icon"><svg viewBox="0 0 24 24"><path d="M3 4h2l2.2 11.2a2 2 0 0 0 2 1.6h8.9a2 2 0 0 0 2-1.6L22 8H6"></path><circle cx="10" cy="20" r="1.3"></circle><circle cx="18" cy="20" r="1.3"></circle></svg></span>
+          <span class="cart-label"><small>مشترياتك</small><b>السلة</b></span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+    <nav class="main-nav">
+      <div class="container nav-inner">
+        <a class="nav-link active" href="#home">الرئيسية</a>
+        <a class="nav-link" href="#products" data-nav-category="all">كل المنتجات</a>
+        <a class="nav-link" href="#products" data-nav-category="pcs">تجميعات PC</a>
+        <a class="nav-link" href="#products" data-nav-category="components">قطع الكمبيوتر</a>
+        <a class="nav-link" href="#products" data-nav-category="peripherals">الإكسسوارات</a>
+        <a class="nav-link" href="#builder">صمّم تجميعتك</a>
+        <a class="nav-link" href="#contact">اتصل بنا</a>
+        <span class="nav-tag">LEVEL UP <i>↗</i></span>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-grid"></div>
+      <div class="hero-glow glow-one"></div><div class="hero-glow glow-two"></div>
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <div class="eyebrow"><span></span> وجهتك لعالم الـ PC والقيمنق</div>
+          <h1>مو بس جهاز...<br><span>هذا عالمك.</span></h1>
+          <p>من أول قطعة لآخر تفصيلة في السيت أب — اختَر معداتك، طوّر أداءك، وخلي كل قيم تجربة مختلفة.</p>
+          <div class="hero-buttons">
+            <a href="#products" class="btn btn-primary">تسوّق المنتجات <span>←</span></a>
+            <a href="#builder" class="btn btn-outline">صمّم تجميعتك <span>⌘</span></a>
+          </div>
+          <div class="hero-trust">
+            <div class="trust-item"><span class="trust-icon">✓</span><span><b>خيارات متنوعة</b><small>للاعبين وصنّاع المحتوى</small></span></div>
+            <div class="trust-item"><span class="trust-icon">⚡</span><span><b>أداء على مزاجك</b><small>اختَر القطع المناسبة لك</small></span></div>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="رسم توضيحي لكمبيوتر ألعاب">
+          <div class="art-orbit orbit-a"></div><div class="art-orbit orbit-b"></div>
+          <div class="floating-chip chip-top"><span class="chip-spark">✦</span><span><small>POWER</small><b>UNLEASHED</b></span></div>
+          <div class="pc-case">
+            <div class="case-top"></div><div class="case-front"><span class="front-line"></span><span class="front-light"></span></div>
+            <div class="case-glass">
+              <div class="gpu"><span class="gpu-logo">ZA</span><span class="gpu-fan"></span><span class="gpu-fan second"></span></div>
+              <div class="motherboard"></div>
+              <div class="cooler"><i></i><i></i><i></i></div>
+              <div class="ram ram-one"></div><div class="ram ram-two"></div>
+              <div class="case-cable"></div>
+            </div>
+            <div class="case-base"></div>
+          </div>
+          <div class="floating-chip chip-bottom"><span class="chip-status"></span><span><small>YOUR NEXT BUILD</small><b>STARTS HERE</b></span></div>
+          <div class="art-caption">BUILD <b>YOUR</b> LEGACY</div>
+        </div>
+      </div>
+      <div class="hero-bottom-line"><div class="container"><span>PC AL ZAEEM</span><span class="line"></span><span>PERFORMANCE · STYLE · GAMING</span></div></div>
+    </section>
+
+    <section class="benefits-strip">
+      <div class="container benefits-grid">
+        <div class="benefit"><span class="benefit-icon">▣</span><div><b>قطع وتجميعات</b><small>خيارات تناسب احتياجك</small></div></div>
+        <div class="benefit"><span class="benefit-icon">◈</span><div><b>ملحقات قيمنق</b><small>لكل تفاصيل السيت أب</small></div></div>
+        <div class="benefit"><span class="benefit-icon">⚙</span><div><b>مساعدة بالاختيار</b><small>خلّنا نساعدك تختار</small></div></div>
+        <div class="benefit"><span class="benefit-icon">⌁</span><div><b>خدمة حسب الطلب</b><small>تواصل معنا للتفاصيل</small></div></div>
+      </div>
+    </section>
+
+    <section class="section categories-section" id="categories">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="section-kicker">اختَر فئتك</span><h2>كل اللي تحتاجه <span>بمكان واحد</span></h2><p>ابدأ من الفئة اللي تدور عليها.</p></div>
+          <a class="text-link" href="#products">عرض كل المنتجات <span>←</span></a>
+        </div>
+        <div class="categories-grid">
+          <button class="category-card category-pc" data-category="pcs"><span class="cat-art pc-icon-art"><i></i><b></b></span><span class="cat-text"><b>تجميعات PC</b><small>أجهزة جاهزة للأداء العالي</small></span><span class="cat-arrow">↙</span></button>
+          <button class="category-card" data-category="components"><span class="cat-art gpu-icon-art"><i></i><b></b></span><span class="cat-text"><b>قطع الكمبيوتر</b><small>معالجات وكروت شاشة والمزيد</small></span><span class="cat-arrow">↙</span></button>
+          <button class="category-card" data-category="monitors"><span class="cat-art monitor-icon-art"><i></i><b></b></span><span class="cat-text"><b>الشاشات</b><small>وضوح وسلاسة بكل لقطة</small></span><span class="cat-arrow">↙</span></button>
+          <button class="category-card" data-category="peripherals"><span class="cat-art keyboard-icon-art"><i></i><b></b></span><span class="cat-text"><b>الإكسسوارات</b><small>كيبورد، ماوس، وسماعات</small></span><span class="cat-arrow">↙</span></button>
+          <button class="category-card" data-category="playstation"><span class="cat-art console-icon-art"><i></i><b></b></span><span class="cat-text"><b>بلايستيشن</b><small>ملحقات وأجهزة ألعاب</small></span><span class="cat-arrow">↙</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="container">
+        <div class="section-heading products-heading">
+          <div><span class="section-kicker">مختارة لك</span><h2>منتجات <span>الزعيم</span></h2><p>اكتشف بعض الخيارات وابدأ بتجهيز سيت أبك.</p></div>
+          <div class="product-tools"><label class="sort-label" for="sortSelect">ترتيب حسب</label><select id="sortSelect"><option value="featured">الأكثر تميزاً</option><option value="low">السعر: الأقل أولاً</option><option value="high">السعر: الأعلى أولاً</option></select></div>
+        </div>
+        <div class="filter-row" id="filterRow">
+          <button class="filter-chip active" data-category="all">الكل</button>
+          <button class="filter-chip" data-category="pcs">تجميعات PC</button>
+          <button class="filter-chip" data-category="components">قطع الكمبيوتر</button>
+          <button class="filter-chip" data-category="monitors">شاشات</button>
+          <button class="filter-chip" data-category="peripherals">إكسسوارات</button>
+          <button class="filter-chip" data-category="playstation">بلايستيشن</button>
+        </div>
+        <div class="products-grid" id="productsGrid" aria-live="polite"></div>
+        <div class="empty-state" id="emptyState" hidden><span>⌕</span><b>ما لقينا منتجات مطابقة</b><small>جرّب كلمة بحث ثانية أو غيّر الفئة.</small><button class="btn btn-outline" id="clearFilters">عرض كل المنتجات</button></div>
+        <p class="demo-note">* المنتجات والأسعار الظاهرة هنا أمثلة تجريبية لتوضيح شكل المتجر، وليست عروض بيع فعلية.</p>
+      </div>
+    </section>
+
+    <section class="builder-section" id="builder">
+      <div class="builder-pattern"></div>
+      <div class="container builder-layout">
+        <div class="builder-copy">
+          <span class="section-kicker">YOUR BUILD · YOUR RULES</span>
+          <h2>جهازك...<br><span>على مقاسك.</span></h2>
+          <p>اختَر القطع الأساسية وشوف تقدير السعر مباشرة. تقدر تغيّر اختياراتك لين توصل للتجميعة اللي تناسب استخدامك.</p>
+          <div class="builder-points"><span>✓ اختيارات قابلة للتغيير</span><span>✓ حساب مباشر للتكلفة</span><span>✓ مناسب كبداية لتجميعتك</span></div>
+          <small class="builder-disclaimer">ملاحظة: هذا المصمّم استعراضي، ولا يتحقق تلقائياً من توافق القطع.</small>
+        </div>
+        <div class="builder-panel">
+          <div class="builder-panel-head"><div><span>PC CONFIGURATOR</span><h3>ابنِ تجميعتك</h3></div><span class="builder-step">01 <i>/</i> 04</span></div>
+          <div class="builder-options">
+            <label class="builder-select"><span><b>المعالج</b><small>CPU</small></span><select id="cpuSelect"><option value="550">AMD Ryzen 5 — 550 ر.س</option><option value="850">AMD Ryzen 7 — 850 ر.س</option><option value="1100">Intel Core i7 — 1,100 ر.س</option></select></label>
+            <label class="builder-select"><span><b>كرت الشاشة</b><small>GPU</small></span><select id="gpuSelect"><option value="1200">RTX فئة متوسطة — 1,200 ر.س</option><option value="1900">RTX فئة أعلى — 1,900 ر.س</option><option value="2700">RTX فئة متقدمة — 2,700 ر.س</option></select></label>
+            <label class="builder-select"><span><b>الذاكرة</b><small>RAM</small></span><select id="ramSelect"><option value="220">16GB DDR5 — 220 ر.س</option><option value="390">32GB DDR5 — 390 ر.س</option><option value="650">64GB DDR5 — 650 ر.س</option></select></label>
+            <label class="builder-select"><span><b>التخزين</b><small>STORAGE</small></span><select id="storageSelect"><option value="180">SSD 1TB — 180 ر.س</option><option value="320">SSD 2TB — 320 ر.س</option><option value="500">SSD 4TB — 500 ر.س</option></select></label>
+          </div>
+          <div class="builder-total"><div><small>السعر التقديري للقطع المختارة</small><strong id="builderTotal">2,150 <i>ر.س</i></strong></div><button id="addBuildToCart" class="btn btn-primary">أضف التجميعة للسلة <span>←</span></button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section promise-section">
+      <div class="container promise-card">
+        <div class="promise-symbol">Z<span>✦</span></div>
+        <div class="promise-copy"><span class="section-kicker">PC AL ZAEEM</span><h2>اختيارك يبدأ من هنا.</h2><p>محتار بأي قطعة تبدأ؟ احكيلنا عن استخدامك وميزانيتك، ونساعدك ترتّب خياراتك.</p></div>
+        <a class="btn btn-primary" href="#contact">خلّنا نساعدك <span>←</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container footer-main">
+      <div class="footer-brand-col"><a class="brand" href="#home"><span class="brand-mark"><span>ZA</span><i></i></span><span class="brand-copy"><strong>بي سي <b>الزعيم</b></strong><small>PC AL ZAEEM</small></span></a><p>مساحتك لعالم الكمبيوتر والألعاب. جهّز، طوّر، والعب بطريقتك.</p><div class="social-links"><a href="#contact" aria-label="انستغرام">ig</a><a href="#contact" aria-label="تيك توك">♪</a><a href="#contact" aria-label="سناب شات">sc</a></div></div>
+      <div class="footer-col"><h4>تسوّق</h4><a href="#products" data-footer-category="pcs">تجميعات PC</a><a href="#products" data-footer-category="components">قطع الكمبيوتر</a><a href="#products" data-footer-category="monitors">الشاشات</a><a href="#products" data-footer-category="peripherals">الإكسسوارات</a></div>
+      <div class="footer-col"><h4>مساعدة</h4><a href="#builder">مصمّم التجميعات</a><a href="#contact">الأسئلة والاستفسارات</a><a href="#contact">سياسة الاستبدال</a><a href="#contact">الشحن والتوصيل</a></div>
+      <div class="footer-col contact-col"><h4>تواصل معنا</h4><p>عندك سؤال أو تحتاج مساعدة باختيار القطع؟</p><a class="contact-cta" href="mailto:hello@example.com">راسلنا عبر البريد <span>↙</span></a><small class="replace-note">يمكنك تغيير البريد وبيانات التواصل من ملف index.html</small></div>
+    </div>
+    <div class="footer-bottom"><div class="container"><span>© 2026 بي سي الزعيم. جميع الحقوق محفوظة.</span><span>صُنع لعشّاق الـ PC والقيمنق <b>✦</b></span></div></div>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="سلة المشتريات" aria-hidden="true">
+    <div class="drawer-head"><div><small>YOUR CART</small><h3>سلة المشتريات <span id="drawerCount">(0)</span></h3></div><button class="close-button" id="closeCart" aria-label="إغلاق السلة">×</button></div>
+    <div class="cart-items" id="cartItems"><div class="cart-empty"><span>🛒</span><b>سلتك لسا فاضية</b><small>أضف المنتجات اللي عجبتك وبتلاقيها هون.</small><button class="btn btn-outline" id="continueShopping">تابع التسوّق</button></div></div>
+    <div class="drawer-footer" id="drawerFooter" hidden><div class="subtotal"><span>المجموع التقديري</span><strong id="cartSubtotal">0 ر.س</strong></div><p>الأسعار تجريبية. لا يتم إرسال طلب أو تحصيل أي مبلغ من هذه النسخة.</p><button class="btn btn-primary checkout-button" id="demoCheckout">متابعة تجريبية <span>←</span></button></div>
+  </aside>
+
+  <div class="modal" id="productModal" role="dialog" aria-modal="true" aria-hidden="true" aria-label="تفاصيل المنتج"><button class="modal-close" id="closeProductModal" aria-label="إغلاق">×</button><div id="productModalContent"></div></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
